@@ -1,1 +1,1 @@
-{"coef":[-1.20719,-0.08916,1.31672,-0.5359,-0.09841],"penalty":0.76,"features":["const","dist","angle","head","head_dist"],"source":"fitted","fitted_on":0,"fit_m":{"shots":7475,"goals":793,"xg":793.1,"logloss":0.2952,"at":"2026-12-14T06:31:25+00:00"}}
+{"coef":[-1.23468,-0.08762,1.32032,-0.51939,-0.0993],"penalty":0.76,"features":["const","dist","angle","head","head_dist"],"source":"fitted","fitted_on":0,"fit_m":{"shots":7508,"goals":795,"xg":795.0,"logloss":0.2954,"at":"2026-12-15T03:47:46+00:00"}}
